@@ -152,19 +152,18 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   right: 20px;
   bottom: 20px;
   z-index: 15;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  height: 56px;
-  padding: 0 46px 0 42px;
-  border-radius: 28px;
-  background: var(--yellow);
-  box-shadow: 0 2px 8px rgb(0 0 0 / .18);
-  color: #2b2b2b;
-  font: 400 19px/1 var(--serif);
-  text-decoration: none;
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #25d366;
+  box-shadow: 0 2px 8px rgb(0 0 0 / .25);
+  color: #fff;
+  transition: transform .2s;
 }
-.chat-button svg { width: 24px; height: 24px; }
+.chat-button:hover { transform: scale(1.08); }
+.chat-button svg { width: 34px; height: 34px; }
 .to-top { display: none; }
 
 /* ---------- Home ---------- */
@@ -501,8 +500,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .site-footer__columns { grid-template-columns: 1fr; gap: 14px; margin: 24px 0 40px; padding-left: 6px; font-size: 19px; }
   .site-footer__copyright { font-size: 10px; }
 
-  .chat-button { right: auto; left: 20px; width: 58px; height: 58px; padding: 0; justify-content: center; border-radius: 50%; }
-  .chat-button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .chat-button { right: auto; left: 20px; }
   .to-top {
     display: grid;
     place-items: center;
