@@ -146,24 +146,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .site-footer__copyright { font-size: 12px; font-weight: 700; text-align: center; }
 .site-footer__registration { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 24px; margin-top: 6px; font-size: 12px; text-align: center; }
 
-/* ---------- Floating buttons ---------- */
-.chat-button {
-  position: fixed;
-  right: 20px;
-  bottom: 20px;
-  z-index: 15;
-  display: grid;
-  place-items: center;
-  width: 60px;
-  height: 60px;
-  border-radius: 50%;
-  background: #25d366;
-  box-shadow: 0 2px 8px rgb(0 0 0 / .25);
-  color: #fff;
-  transition: transform .2s;
-}
-.chat-button:hover { transform: scale(1.08); }
-.chat-button svg { width: 34px; height: 34px; }
+/* ---------- Back to top button ---------- */
 .to-top { display: none; }
 
 /* ---------- Home ---------- */
@@ -432,7 +415,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .js .nav__list { display: block; }
   .js .nav__list a { padding: 22px 0; border-bottom: 1px solid var(--black); font-size: 18px; line-height: 22px; text-align: center; }
   .menu-open { overflow: hidden; }
-  .menu-open .chat-button, .menu-open .to-top { display: none; }
+  .menu-open .to-top { display: none; }
 }
 
 /* ---------- Mobile ---------- */
@@ -500,7 +483,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .site-footer__columns { grid-template-columns: 1fr; gap: 14px; margin: 24px 0 40px; padding-left: 6px; font-size: 19px; }
   .site-footer__copyright { font-size: 10px; }
 
-  .chat-button { right: auto; left: 20px; }
   .to-top {
     display: grid;
     place-items: center;

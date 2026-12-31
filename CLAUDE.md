@@ -12,8 +12,8 @@ Maldives. Live at https://proemployment.com.mv (also `www.` and `pro-employment.
 
 ## Structure
 
-- `site/*.html`: nine hand-written pages. The header, footer, WhatsApp button and `<head>`
-  tags are repeated in every page, so a change to one of them must be made in all nine.
+- `site/*.html`: nine hand-written pages. The header, footer, back to top button and
+  `<head>` tags are repeated in every page, so a change to one of them must be made in all nine.
 - `404.html` uses root-relative links (`/css/...`); the other pages use relative links.
 - `site/css/style.css` and `site/js/main.js` are shared by all pages. Fonts are self-hosted.
 - Brand colours: yellow `#ffd917`, logo yellow `#ffbf00`, black, dark grey `#404040`.
@@ -32,8 +32,7 @@ Maldives. Live at https://proemployment.com.mv (also `www.` and `pro-employment.
 ## Facts to keep consistent
 
 - Name: always "Pro Employment Agency", never "ProEmployment" or "PrimeForce".
-- WhatsApp and phone: +960 723 6294. The chat button is the WhatsApp logo and opens
-  `https://wa.me/9607236294`.
+- Phone: +960 723 6294. The site has no WhatsApp chat button (removed at the owner's request).
 - Address: Corel Ville C9-GF-D, Ground Floor, Chanbeylee Magu, Hulhumale' Phase 1, Maldives.
 - Employment Agency License Number EAA-2025-0021. Company Registration Number C18552025.
 - The footer year is 2027. There is no login link.
